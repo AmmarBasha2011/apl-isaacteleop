@@ -1,20 +1,20 @@
 {
-  "name": "isaacteleop",
-  "package": "isaacteleop",
-  "version": "1.0.0",
-  "title": "مكتبة isaacteleop — مكتبة isaacteleop للغة APL للغة APL",
-  "description": "مكتبة isaacteleop للغة APL. كلمات عربية للغة APL تلف حزمة isaaccapture.",
-  "entry": "isaacteleop_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "isaacteleop"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "isaacteleop"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-isaacteleop"
+ "name": "isaacteleop",
+ "package": "isaacteleop",
+ "version": "1.0.0",
+ "title": "مكتبة isaacteleop للغة APL",
+ "description": "مكتبة isaacteleop للغة APL. كلمات عربية للغة APL تلف حزمة isaaccapture.",
+ "entry": "isaacteleop_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "isaacteleop"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "isaacteleop"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-isaacteleop"
 }
